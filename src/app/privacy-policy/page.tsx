@@ -3,8 +3,8 @@ import type { Metadata } from "next";
 import Footer from "@/app/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | Society Mortgage",
-  description: "Privacy Policy for Society Mortgage",
+  title: "Privacy Policy | West Capital Lending",
+  description: "Privacy Policy for West Capital Lending",
 };
 
 export default function PrivacyPolicy() {
@@ -14,9 +14,14 @@ export default function PrivacyPolicy() {
       <header className="bg-white border-b border-gray-200 px-5 py-3.5 sticky top-0 z-50">
         <Link
           href="/"
-          className="text-base font-semibold text-gray-900 tracking-tight hover:text-[#8b1a2e] transition-colors"
+          className="flex items-center gap-3 hover:opacity-80 transition-opacity"
         >
-          Society Mortgage
+          <div className="w-8 h-8 rounded-full bg-[#8b1a2e] flex items-center justify-center flex-shrink-0">
+            <span className="text-white font-bold text-sm">W</span>
+          </div>
+          <span className="text-base font-semibold text-gray-900 tracking-tight">
+            West Capital Lending
+          </span>
         </Link>
       </header>
 
@@ -35,7 +40,7 @@ export default function PrivacyPolicy() {
               1. Introduction
             </h2>
             <p className="leading-relaxed">
-              Society Mortgage (&quot;we,&quot; &quot;our,&quot; or
+              West Capital Lending (&quot;we,&quot; &quot;our,&quot; or
               &quot;us&quot;) is committed to protecting your personal
               information and your right to privacy. This Privacy Policy
               explains how we collect, use, disclose, and safeguard your
@@ -93,10 +98,10 @@ export default function PrivacyPolicy() {
               out at any time by replying STOP to any message. For help, reply
               HELP or contact us at{" "}
               <a
-                href="mailto:support@usesocietymortgage.com"
+                href="mailto:support@westcapitallendingtry.com"
                 className="text-[#8b1a2e] underline"
               >
-                support@usesocietymortgage.com
+                support@westcapitallendingtry.com
               </a>
               .
             </p>
@@ -139,10 +144,10 @@ export default function PrivacyPolicy() {
               You have the right to access, correct, or delete your personal
               information. To exercise these rights, please contact us at{" "}
               <a
-                href="mailto:support@usesocietymortgage.com"
+                href="mailto:support@westcapitallendingtry.com"
                 className="text-[#8b1a2e] underline"
               >
-                support@usesocietymortgage.com
+                support@westcapitallendingtry.com
               </a>
               .
             </p>
@@ -157,22 +162,22 @@ export default function PrivacyPolicy() {
               contact us:
             </p>
             <div className="mt-3 text-gray-700">
-              <p className="font-semibold">Society Mortgage</p>
-              <p>330 SW 2nd Street. #111</p>
-              <p>Fort Lauderdale, FL 33312</p>
+              <p className="font-semibold">West Capital Lending</p>
+              <p>24 Executive Park, Ste 250</p>
+              <p>Irvine, CA 92614</p>
               <p>
                 Email:{" "}
                 <a
-                  href="mailto:support@usesocietymortgage.com"
+                  href="mailto:support@westcapitallendingtry.com"
                   className="text-[#8b1a2e] underline"
                 >
-                  support@usesocietymortgage.com
+                  support@westcapitallendingtry.com
                 </a>
               </p>
               <p>
                 Phone:{" "}
-                <a href="tel:12162367266" className="text-[#8b1a2e] underline">
-                  +1 (216) 236-7266
+                <a href="tel:18556200238" className="text-[#8b1a2e] underline">
+                  +1 (855) 620-0238
                 </a>
               </p>
             </div>

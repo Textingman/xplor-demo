@@ -37,9 +37,14 @@ export default function Home() {
     <div className="flex flex-col min-h-screen">
       {/* Top Bar */}
       <header className="bg-white border-b border-gray-200 px-5 py-3.5 sticky top-0 z-50">
-        <span className="text-base font-semibold text-gray-900 tracking-tight">
-          Society Mortgage
-        </span>
+        <div className="flex items-center gap-3">
+          <div className="w-8 h-8 rounded-full bg-[#8b1a2e] flex items-center justify-center flex-shrink-0">
+            <span className="text-white font-bold text-sm">W</span>
+          </div>
+          <span className="text-base font-semibold text-gray-900 tracking-tight">
+            West Capital Lending
+          </span>
+        </div>
       </header>
 
       {/* Hero Section */}
@@ -61,12 +66,12 @@ export default function Home() {
           <div className="bg-white rounded-md px-9 py-5 flex flex-col items-center gap-2 shadow-md min-w-[180px]">
             {/* Logo placeholder - replace with actual logo */}
             <div className="w-20 h-20 rounded-full bg-[#8b1a2e] flex items-center justify-center">
-              <span className="text-white font-bold text-xl">M</span>
+              <span className="text-white font-bold text-xl">W</span>
             </div>
             <span className="text-[#8b1a2e] font-bold text-lg uppercase tracking-wider text-center leading-tight">
-              Society
+              West Capital
               <br />
-              Mortgage
+              Lending
             </span>
           </div>
 
@@ -215,20 +220,20 @@ export default function Home() {
               className="text-sm text-gray-600 leading-relaxed cursor-pointer"
             >
               By checking this box and submitting this form, you agree to
-              receive customer care text messages from Society Mortgage. I
+              receive customer care text messages from West Capital Lending. I
               understand I may opt out of SMS communication by replying
               &apos;STOP&apos;. Reply HELP or email{" "}
               <a
-                href="mailto:support@usesocietymortgage.com"
+                href="mailto:support@westcapitallendingtry.com"
                 className="text-[#8b1a2e] underline"
               >
-                support@usesocietymortgage.com
+                support@westcapitallendingtry.com
               </a>{" "}
               for help. Message and Data rates may apply. Message frequency
               varies. Carriers are not liable for delayed or undelivered
               messages. Opting in to SMS is optional and not required to submit
               this form or use our services. All messages will be handled by
-              Society Mortgage.
+              West Capital Lending.
             </label>
           </div>
 

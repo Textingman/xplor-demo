@@ -8,8 +8,16 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Society Mortgage",
-  description: "Society Mortgage - Quality Home Construction Services",
+  title: "West Capital Lending",
+  description: "West Capital Lending",
+  openGraph: {
+    title: "West Capital Lending",
+    description: "West Capital Lending",
+  },
+  twitter: {
+    title: "West Capital Lending",
+    description: "West Capital Lending",
+  },
 };
 
 export default function RootLayout({

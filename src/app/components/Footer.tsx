@@ -16,11 +16,11 @@ export default function Footer() {
               <strong className="text-white block mb-0.5">
                 Mailing Address
               </strong>
-              Society Mortgage
+              West Capital Lending
               <br />
-              330 SW 2nd Street. #111
+              24 Executive Park, Ste 250
               <br />
-              Fort Lauderdale, FL 33312
+              Irvine, CA 92614
             </div>
           </div>
 
@@ -28,10 +28,10 @@ export default function Footer() {
           <div className="flex items-center gap-3.5 mb-4">
             <span className="text-lg flex-shrink-0">✉</span>
             <a
-              href="mailto:support@usesocietymortgage.com"
+              href="mailto:support@westcapitallendingtry.com"
               className="text-sm text-gray-400 hover:text-white transition-colors"
             >
-              support@usesocietymortgage.com
+              support@westcapitallendingtry.com
             </a>
           </div>
 
@@ -39,10 +39,10 @@ export default function Footer() {
           <div className="flex items-center gap-3.5">
             <span className="text-lg flex-shrink-0">📞</span>
             <a
-              href="tel:12162367266"
+              href="tel:18556200238"
               className="text-sm text-gray-400 hover:text-white transition-colors"
             >
-              +1 (216) 236-7266
+              +1 (855) 620-0238
             </a>
           </div>
         </div>
@@ -51,9 +51,9 @@ export default function Footer() {
         <div className="border-t border-gray-700 pt-5 flex items-center justify-between gap-4">
           <div>
             <p className="text-white font-bold text-base mb-1.5">
-              Society Mortgage
+              West Capital Lending
             </p>
-            <p className="text-gray-500 text-sm">2026 - Society Mortgage</p>
+            <p className="text-gray-500 text-sm">2026 - West Capital Lending</p>
             <div className="flex gap-4 mt-2">
               <Link
                 href="/privacy-policy"
